@@ -1,0 +1,11 @@
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.SharedKernel\bin\Debug\net8.0\CatFactsApp.SharedKernel.deps.json
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.SharedKernel\bin\Debug\net8.0\CatFactsApp.SharedKernel.dll
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.SharedKernel\bin\Debug\net8.0\CatFactsApp.SharedKernel.pdb
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.SharedKernel\obj\Debug\net8.0\CatFactsApp.SharedKernel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.SharedKernel\obj\Debug\net8.0\CatFactsApp.SharedKernel.AssemblyInfoInputs.cache
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.SharedKernel\obj\Debug\net8.0\CatFactsApp.SharedKernel.AssemblyInfo.cs
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.SharedKernel\obj\Debug\net8.0\CatFactsApp.SharedKernel.csproj.CoreCompileInputs.cache
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.SharedKernel\obj\Debug\net8.0\CatFactsApp.SharedKernel.dll
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.SharedKernel\obj\Debug\net8.0\refint\CatFactsApp.SharedKernel.dll
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.SharedKernel\obj\Debug\net8.0\CatFactsApp.SharedKernel.pdb
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.SharedKernel\obj\Debug\net8.0\ref\CatFactsApp.SharedKernel.dll

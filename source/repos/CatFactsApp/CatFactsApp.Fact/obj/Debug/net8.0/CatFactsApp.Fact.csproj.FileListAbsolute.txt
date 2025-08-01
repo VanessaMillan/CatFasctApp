@@ -1,0 +1,17 @@
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.Fact\bin\Debug\net8.0\CatFactsApp.Fact.deps.json
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.Fact\bin\Debug\net8.0\CatFactsApp.Fact.dll
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.Fact\bin\Debug\net8.0\CatFactsApp.Fact.pdb
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.Fact\bin\Debug\net8.0\CatFactsApp.Integration.dll
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.Fact\bin\Debug\net8.0\CatFactsApp.SharedKernel.dll
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.Fact\bin\Debug\net8.0\CatFactsApp.Integration.pdb
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.Fact\bin\Debug\net8.0\CatFactsApp.SharedKernel.pdb
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.Fact\obj\Debug\net8.0\CatFactsApp.Fact.csproj.AssemblyReference.cache
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.Fact\obj\Debug\net8.0\CatFactsApp.Fact.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.Fact\obj\Debug\net8.0\CatFactsApp.Fact.AssemblyInfoInputs.cache
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.Fact\obj\Debug\net8.0\CatFactsApp.Fact.AssemblyInfo.cs
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.Fact\obj\Debug\net8.0\CatFactsApp.Fact.csproj.CoreCompileInputs.cache
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.Fact\obj\Debug\net8.0\CatFactsApp.Fact.csproj.CopyComplete
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.Fact\obj\Debug\net8.0\CatFactsApp.Fact.dll
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.Fact\obj\Debug\net8.0\refint\CatFactsApp.Fact.dll
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.Fact\obj\Debug\net8.0\CatFactsApp.Fact.pdb
+C:\Users\lizet\source\repos\CatFactsApp\CatFactsApp.Fact\obj\Debug\net8.0\ref\CatFactsApp.Fact.dll
